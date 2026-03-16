@@ -91,7 +91,7 @@ export default function Experience() {
 
               <div className="w-full h-64 md:h-[400px] bg-zinc-900 rounded-3xl overflow-hidden relative mb-8 shadow-lg group-hover:shadow-2xl transition-shadow duration-500 flex items-center justify-center">
                 <video 
-                  src="/video/exp1.mp4" 
+                  src="/video/exp1.MP4" 
                   poster="/image/thumbnail.jpg" 
                   controls 
                   playsInline 
